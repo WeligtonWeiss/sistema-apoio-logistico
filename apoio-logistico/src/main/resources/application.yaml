@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: apoio-logistico
+  datasource:
+    url: jdbc:mysql://localhost:3306/flight_checkin
+    username: root
+    password: admin
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8080
